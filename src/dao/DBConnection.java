@@ -16,7 +16,7 @@ public class DBConnection {
     private static final String USER = "root";
 
     // Contraseña de la base de datos
-    private static final String PASS = "Chimuelohipo233";
+    private static final String PASS = "Contraseña";
 
     /**
      * Obtiene una conexión activa a la base de datos MySQL
